@@ -1,0 +1,8 @@
+<h2>Your Cart</h2>
+<div id="cart"></div>
+<button onclick="checkout()">Checkout</button>
+<script>
+let items=JSON.parse(localStorage.cart||"[]");
+cart.innerHTML=items.map(x=>`<p>${x.name} - ₹${x.price}</p>`).join("");
+function checkout(){alert("Order placed successfully (Demo checkout)");}
+</script>
